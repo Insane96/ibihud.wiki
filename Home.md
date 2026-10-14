@@ -1,20 +1,11 @@
 # Item & Block Info Hud
 
-Shows infos on the top left of the screen (cardinal direction, position, altitude, time, day, moon phase, weather, biome) when the player is carrying certain items, is looking at an item frame holding one of them, or is looking at certain blocks.
+Shows infos on the top left of the screen when you carry certain items (also inside a bundle), look at an item frame holding one of them, or look at certain blocks.
 
-E.g. carry a compass to see which direction you're facing and your coordinates, or carry a clock (or look at one in an item frame) to see the time.
-
-The mod was split from the HUD Infos feature of [Insane's Survival Overhaul](https://modrinth.com/modpack/insanes-survival-overhaul).
-
-## Requirements
-* Minecraft 1.21.1
-* NeoForge
-* [InsaneLib](https://modrinth.com/mod/insanelib)
-
-The mod is needed **on both the client and the server**, see [[Multiplayer]].
+Requires [InsaneLib](https://modrinth.com/mod/insanelib) and must be installed **on both client and server**: without it on the server no info is shown and a warning appears in chat.
 
 ## Infos
-| Info | Default items | Default blocks |
+| Info | Items | Blocks |
 |---|---|---|
 | Cardinal direction | Compass | |
 | Position | Compass | |
@@ -25,4 +16,8 @@ The mod is needed **on both the client and the server**, see [[Multiplayer]].
 | Weather | | Supplementaries' Wind Vane |
 | Biome | | |
 
-See [[Infos]] for details, [[Enabling Infos]] for how items and blocks enable them, and [[Datapacks]] to change which items and blocks enable each info.
+* **Day** counts the days since the world was created, sleeping and `/time` don't change it.
+* **Weather** is hidden in dimensions without a sky.
+* **Biome** has no default item or block, it can be enabled with a datapack.
+
+Each info can be hidden in the client config. Which items and blocks enable them can be changed with a [[datapack|Datapacks]].
