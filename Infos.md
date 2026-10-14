@@ -18,7 +18,7 @@ Infos are shown on the top left of the screen in the order of the table below, o
 Entries from other mods are optional: they're only used if that mod is installed.
 
 ## Notes
-* **Day** counts the days passed, starting from 1, based on the time of day: it advances when sleeping through the night and follows `/time add`. `/time set` sets the time of day itself, so e.g. `/time set day` brings the counter back to Day 1.
+* **Day** counts the days since the world was created, starting from 1, based on the world's total time. Sleeping and changing the time with `/time set` or `/time add` don't change it.
 * **Weather** takes into account the biome the player is in: it shows `Cloudy` instead of `Rain` in biomes where it doesn't rain (e.g. deserts) and `Snow` in cold biomes. A thunderstorm always shows as `Thunderstorm`. Weather isn't shown at all in dimensions without a sky (e.g. the Nether and the End).
 * **Weather** without Supplementaries has no default item or block.
 * **Biome** has no default item or block. It can be enabled with a datapack (see [[Datapacks]]) or by mods/modpacks that add entries to its tags.
